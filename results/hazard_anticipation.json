@@ -1,0 +1,117 @@
+{
+  "config": {
+    "theta": 0.6,
+    "sustainK": 3,
+    "T0_s": 300.0,
+    "note": "weights=MEASURED median FED@300s per class; species map=LITERATURE categorical"
+  },
+  "A_speciation_anticipation": {
+    "call_rate": 0.49375,
+    "call_before_tenability_rate": 0.425,
+    "median_call_time_s": 151.79666666666668,
+    "median_margin_s": 858.4666666666667,
+    "per_class": {
+      "Wood": {
+        "call_rate": 0.525,
+        "before_tenability_rate": 0.375,
+        "median_call_time_s": 246.3066666666667
+      },
+      "Polymer": {
+        "call_rate": 0.45,
+        "before_tenability_rate": 0.45,
+        "median_call_time_s": 313.2866666666667
+      },
+      "Textile": {
+        "call_rate": 0.625,
+        "before_tenability_rate": 0.575,
+        "median_call_time_s": 119.03666666666668
+      },
+      "Composite": {
+        "call_rate": 0.375,
+        "before_tenability_rate": 0.3,
+        "median_call_time_s": 85.46666666666667
+      }
+    }
+  },
+  "B_hazard_weighted_alert": {
+    "weights": {
+      "Wood": {
+        "median_FED_at_300s": 0.09730726680952381,
+        "weight": 0.2043256360495194
+      },
+      "Polymer": {
+        "median_FED_at_300s": 0.15137032146455026,
+        "weight": 0.3178471477655082
+      },
+      "Textile": {
+        "median_FED_at_300s": 0.14062670003703703,
+        "weight": 0.2952877094663222
+      },
+      "Composite": {
+        "median_FED_at_300s": 0.08693192311534391,
+        "weight": 0.1825395067186502
+      }
+    },
+    "hazard_rank_measured": [
+      "Polymer",
+      "Textile",
+      "Wood",
+      "Composite"
+    ],
+    "alert_rate_plain": 0.63125,
+    "alert_rate_hz": 1.0,
+    "median_lead_plain_s": 662.84,
+    "median_lead_hz_s": 1126.4083333333333,
+    "per_class_lead_hz": {
+      "Wood": 1010.5100000000002,
+      "Polymer": 1132.9833333333333,
+      "Textile": 1166.725,
+      "Composite": 1316.6083333333336
+    },
+    "coverage_matched": {
+      "plain": {
+        "theta": 0.6,
+        "alert_rate": 0.63125,
+        "median_lead_s": 662.84
+      },
+      "hazard_weighted": {
+        "theta": 0.7700000000000005,
+        "alert_rate": 0.65,
+        "median_lead_s": 908.5033333333333
+      },
+      "per_class_median_lead_hz": {
+        "Wood": 1073.0983333333334,
+        "Polymer": 797.3816666666667,
+        "Textile": 1050.5433333333335,
+        "Composite": 759.3833333333333
+      },
+      "note": "hz threshold swept to match plain alert coverage (fair comparison)"
+    }
+  },
+  "species_map_literature": {
+    "Wood": {
+      "CO": "High",
+      "HCN": "Low",
+      "HCl": "-",
+      "Acrolein": "Med"
+    },
+    "Polymer": {
+      "CO": "High",
+      "HCN": "Med-High",
+      "HCl": "High",
+      "Acrolein": "-"
+    },
+    "Textile": {
+      "CO": "Med",
+      "HCN": "High",
+      "HCl": "-",
+      "Acrolein": "-"
+    },
+    "Composite": {
+      "CO": "Med",
+      "HCN": "Med",
+      "HCl": "Med",
+      "Acrolein": "-"
+    }
+  }
+}

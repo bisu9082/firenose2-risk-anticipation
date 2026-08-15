@@ -1,0 +1,18 @@
+{
+  "R1_with_smoke": {
+    "f1_mean": 0.7097,
+    "f1_std": 0.0516
+  },
+  "R1_no_smoke": {
+    "f1_mean": 0.6508,
+    "f1_std": 0.0768
+  },
+  "R0_with_smoke": {
+    "f1_mean": 0.6435,
+    "f1_std": 0.0757
+  },
+  "R0_no_smoke": {
+    "f1_mean": 0.5773,
+    "f1_std": 0.0706
+  }
+}

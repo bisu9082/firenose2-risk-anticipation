@@ -1,0 +1,56 @@
+{
+  "config": {
+    "grid": "fixed 60 s steps, 60..3600 s",
+    "K": 3,
+    "theta": 0.6,
+    "note": "fully causal schedule: no duration knowledge; features in real-time units"
+  },
+  "fed_reach_rate": 0.4625,
+  "H2_fixed": {
+    "lead_static_mean": 504.29589583333325,
+    "lead_dynamic_mean": 374.2037291666667,
+    "delta_mean_s": -130.09216666666666,
+    "delta_ci95": [
+      -263.1437161458333,
+      5.791594270833338
+    ],
+    "p_wilcoxon": 0.10312346087754401,
+    "cohens_d": -0.1885288795989621
+  },
+  "anticipation_fixed": {
+    "call_rate": 0.44375,
+    "call_before_tenability_rate": 0.39375,
+    "median_call_time_s": 180.0,
+    "median_margin_s": 832.0,
+    "per_class_before": {
+      "Wood": 0.375,
+      "Polymer": 0.425,
+      "Textile": 0.575,
+      "Composite": 0.2
+    }
+  },
+  "hazard_weighted_fixed": {
+    "plain": {
+      "theta": 0.6,
+      "alert_rate": 0.59375,
+      "median_lead_s": 720.88
+    },
+    "hazard_weighted": {
+      "theta": 0.7900000000000005,
+      "alert_rate": 0.5875,
+      "median_lead_s": 915.4316666666667
+    },
+    "weights_median_FED300": {
+      "Wood": 0.09730726680952381,
+      "Polymer": 0.15137032146455026,
+      "Textile": 0.14062670003703703,
+      "Composite": 0.08693192311534391
+    },
+    "rank": [
+      "Polymer",
+      "Textile",
+      "Wood",
+      "Composite"
+    ]
+  }
+}

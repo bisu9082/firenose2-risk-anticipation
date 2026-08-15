@@ -1,0 +1,182 @@
+{
+  "dynamic": [
+    {
+      "theta": 0.3,
+      "call_rate_any": 1.0,
+      "correct_call_rate": 0.319,
+      "false_call_rate": 0.681,
+      "mean_lead": 433.0,
+      "median_lead_called": 1086.0
+    },
+    {
+      "theta": 0.35,
+      "call_rate_any": 0.994,
+      "correct_call_rate": 0.338,
+      "false_call_rate": 0.656,
+      "mean_lead": 449.0,
+      "median_lead_called": 1086.0
+    },
+    {
+      "theta": 0.4,
+      "call_rate_any": 0.975,
+      "correct_call_rate": 0.338,
+      "false_call_rate": 0.637,
+      "mean_lead": 445.0,
+      "median_lead_called": 1072.0
+    },
+    {
+      "theta": 0.45,
+      "call_rate_any": 0.938,
+      "correct_call_rate": 0.406,
+      "false_call_rate": 0.531,
+      "mean_lead": 477.0,
+      "median_lead_called": 1024.0
+    },
+    {
+      "theta": 0.5,
+      "call_rate_any": 0.863,
+      "correct_call_rate": 0.475,
+      "false_call_rate": 0.388,
+      "mean_lead": 545.0,
+      "median_lead_called": 1003.0
+    },
+    {
+      "theta": 0.55,
+      "call_rate_any": 0.738,
+      "correct_call_rate": 0.456,
+      "false_call_rate": 0.281,
+      "mean_lead": 466.0,
+      "median_lead_called": 899.0
+    },
+    {
+      "theta": 0.6,
+      "call_rate_any": 0.594,
+      "correct_call_rate": 0.4,
+      "false_call_rate": 0.194,
+      "mean_lead": 362.0,
+      "median_lead_called": 755.0
+    },
+    {
+      "theta": 0.65,
+      "call_rate_any": 0.475,
+      "correct_call_rate": 0.35,
+      "false_call_rate": 0.125,
+      "mean_lead": 296.0,
+      "median_lead_called": 680.0
+    },
+    {
+      "theta": 0.7,
+      "call_rate_any": 0.369,
+      "correct_call_rate": 0.312,
+      "false_call_rate": 0.056,
+      "mean_lead": 235.0,
+      "median_lead_called": 592.0
+    },
+    {
+      "theta": 0.75,
+      "call_rate_any": 0.287,
+      "correct_call_rate": 0.256,
+      "false_call_rate": 0.031,
+      "mean_lead": 162.0,
+      "median_lead_called": 548.0
+    },
+    {
+      "theta": 0.8,
+      "call_rate_any": 0.225,
+      "correct_call_rate": 0.206,
+      "false_call_rate": 0.019,
+      "mean_lead": 105.0,
+      "median_lead_called": 424.0
+    }
+  ],
+  "static": [
+    {
+      "theta": 0.3,
+      "call_rate_any": 1.0,
+      "correct_call_rate": 0.312,
+      "false_call_rate": 0.688,
+      "mean_lead": 410.0,
+      "median_lead_called": 1070.0
+    },
+    {
+      "theta": 0.35,
+      "call_rate_any": 1.0,
+      "correct_call_rate": 0.312,
+      "false_call_rate": 0.688,
+      "mean_lead": 409.0,
+      "median_lead_called": 1070.0
+    },
+    {
+      "theta": 0.4,
+      "call_rate_any": 1.0,
+      "correct_call_rate": 0.356,
+      "false_call_rate": 0.644,
+      "mean_lead": 457.0,
+      "median_lead_called": 1056.0
+    },
+    {
+      "theta": 0.45,
+      "call_rate_any": 0.981,
+      "correct_call_rate": 0.388,
+      "false_call_rate": 0.594,
+      "mean_lead": 477.0,
+      "median_lead_called": 1054.0
+    },
+    {
+      "theta": 0.5,
+      "call_rate_any": 0.95,
+      "correct_call_rate": 0.438,
+      "false_call_rate": 0.512,
+      "mean_lead": 518.0,
+      "median_lead_called": 927.0
+    },
+    {
+      "theta": 0.55,
+      "call_rate_any": 0.944,
+      "correct_call_rate": 0.438,
+      "false_call_rate": 0.506,
+      "mean_lead": 459.0,
+      "median_lead_called": 830.0
+    },
+    {
+      "theta": 0.6,
+      "call_rate_any": 0.9,
+      "correct_call_rate": 0.444,
+      "false_call_rate": 0.456,
+      "mean_lead": 432.0,
+      "median_lead_called": 691.0
+    },
+    {
+      "theta": 0.65,
+      "call_rate_any": 0.731,
+      "correct_call_rate": 0.419,
+      "false_call_rate": 0.312,
+      "mean_lead": 350.0,
+      "median_lead_called": 631.0
+    },
+    {
+      "theta": 0.7,
+      "call_rate_any": 0.6,
+      "correct_call_rate": 0.388,
+      "false_call_rate": 0.212,
+      "mean_lead": 297.0,
+      "median_lead_called": 592.0
+    },
+    {
+      "theta": 0.75,
+      "call_rate_any": 0.456,
+      "correct_call_rate": 0.331,
+      "false_call_rate": 0.125,
+      "mean_lead": 257.0,
+      "median_lead_called": 548.0
+    },
+    {
+      "theta": 0.8,
+      "call_rate_any": 0.319,
+      "correct_call_rate": 0.263,
+      "false_call_rate": 0.056,
+      "mean_lead": 163.0,
+      "median_lead_called": 477.0
+    }
+  ]
+}

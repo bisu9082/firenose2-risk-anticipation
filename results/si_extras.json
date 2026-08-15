@@ -1,0 +1,102 @@
+{
+  "smoke_availability": {
+    "Wood": {
+      "available": 34,
+      "n": 40
+    },
+    "Polymer": {
+      "available": 35,
+      "n": 40
+    },
+    "Textile": {
+      "available": 40,
+      "n": 40
+    },
+    "Composite": {
+      "available": 29,
+      "n": 40
+    },
+    "overall": 0.8625
+  },
+  "hz_threshold_sweep": [
+    {
+      "theta": 0.35,
+      "alert_rate": 1.0,
+      "median_lead_s": 1095.0
+    },
+    {
+      "theta": 0.4,
+      "alert_rate": 1.0,
+      "median_lead_s": 1095.0
+    },
+    {
+      "theta": 0.45,
+      "alert_rate": 1.0,
+      "median_lead_s": 1095.0
+    },
+    {
+      "theta": 0.5,
+      "alert_rate": 1.0,
+      "median_lead_s": 1095.0
+    },
+    {
+      "theta": 0.55,
+      "alert_rate": 1.0,
+      "median_lead_s": 1095.0
+    },
+    {
+      "theta": 0.6,
+      "alert_rate": 1.0,
+      "median_lead_s": 1095.0
+    },
+    {
+      "theta": 0.65,
+      "alert_rate": 0.969,
+      "median_lead_s": 1101.0
+    },
+    {
+      "theta": 0.7,
+      "alert_rate": 0.856,
+      "median_lead_s": 1085.0
+    },
+    {
+      "theta": 0.75,
+      "alert_rate": 0.762,
+      "median_lead_s": 982.0
+    },
+    {
+      "theta": 0.8,
+      "alert_rate": 0.531,
+      "median_lead_s": 910.0
+    },
+    {
+      "theta": 0.85,
+      "alert_rate": 0.275,
+      "median_lead_s": 767.0
+    },
+    {
+      "theta": 0.9,
+      "alert_rate": 0.138,
+      "median_lead_s": 561.0
+    },
+    {
+      "theta": 0.95,
+      "alert_rate": 0.069,
+      "median_lead_s": 488.0
+    }
+  ],
+  "hcn_scenarios": {
+    "baseline_CO_only": {
+      "before_tenability_rate": 0.394,
+      "median_margin_s": 832.0
+    },
+    "moderate_HCN (Polymer,Textile x0.75)": {
+      "before_tenability_rate": 0.388,
+      "median_margin_s": 605.0
+    },
+    "severe_HCN (Polymer,Textile x0.50)": {
+      "before_tenability_rate": 0.362,
+      "median_margin_s": 427.0
+    }
+  }
+}

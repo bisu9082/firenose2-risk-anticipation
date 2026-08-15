@@ -1,0 +1,64 @@
+{
+  "per_seed": [
+    {
+      "seed": 0,
+      "cov_dyn": 0.594,
+      "cov_sta": 0.6,
+      "theta_sta": 0.7,
+      "mean_lead_dyn": 361.7,
+      "mean_lead_sta": 297.1,
+      "correct_rate_dyn": 0.4,
+      "correct_rate_sta": 0.388
+    },
+    {
+      "seed": 1,
+      "cov_dyn": 0.613,
+      "cov_sta": 0.662,
+      "theta_sta": 0.7,
+      "mean_lead_dyn": 419.5,
+      "mean_lead_sta": 366.4,
+      "correct_rate_dyn": 0.406,
+      "correct_rate_sta": 0.425
+    },
+    {
+      "seed": 2,
+      "cov_dyn": 0.562,
+      "cov_sta": 0.588,
+      "theta_sta": 0.7,
+      "mean_lead_dyn": 372.5,
+      "mean_lead_sta": 336.3,
+      "correct_rate_dyn": 0.4,
+      "correct_rate_sta": 0.388
+    },
+    {
+      "seed": 3,
+      "cov_dyn": 0.588,
+      "cov_sta": 0.631,
+      "theta_sta": 0.7,
+      "mean_lead_dyn": 383.0,
+      "mean_lead_sta": 344.6,
+      "correct_rate_dyn": 0.388,
+      "correct_rate_sta": 0.419
+    },
+    {
+      "seed": 4,
+      "cov_dyn": 0.625,
+      "cov_sta": 0.675,
+      "theta_sta": 0.65,
+      "mean_lead_dyn": 411.3,
+      "mean_lead_sta": 369.9,
+      "correct_rate_dyn": 0.419,
+      "correct_rate_sta": 0.4
+    }
+  ],
+  "paired_perfire_over5seeds": {
+    "mean_delta_s": 46.76457083333334,
+    "ci95": [
+      -45.5486596875,
+      138.21454562500003
+    ],
+    "p_wilcoxon": 0.2221836298548,
+    "cohens_d": 0.08411049573012816,
+    "n": 160
+  }
+}
